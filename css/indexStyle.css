@@ -1,0 +1,148 @@
+* {
+    padding: 0%;
+    margin:0%;
+}
+
+body {
+    background-color: #271d24;
+    line-height: 1.8;
+    font-family: sans-serif;
+    color: #f1a76b;
+    margin: 40px;
+}
+
+p {
+    color:#f1a76b;
+    font-size: normal;
+    line-height: 35px;
+}
+
+#headerLogo{
+    width: 95%;
+    height: 400px;
+    background-image: url("../imagenes/bgCoffee.png");
+    padding: 20px;
+    color: #f1a76b;
+}
+
+section {
+    border: 5px solid #f1a76b;
+    border-radius: 10px;
+    margin: 40px;
+    padding: 25px;
+    background-color: #f8e5b9;
+    opacity: 0.8;
+}
+
+article {
+    border: 5px solid #f1a76b;
+    border-radius: 10px;
+    margin: 25px;
+    padding: 25px;
+    background-color: #271d24;
+}
+
+.cabeceraDePaginas {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    background-color: #f1a76b;
+    font-size:xx-large;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    opacity: 0.7;
+    text-align: left;
+    color: #271d24;
+}
+
+h2 {
+    font-size:xx-large;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    opacity: 0.8;
+    color: #f1a76b;
+}
+
+button {
+    background-color: #f1a76b;
+    border: 10px;
+    padding: 10px 25px;
+    text-align: center;
+    font-size: 15px;
+    margin: 4px 2px;
+    cursor: pointer;
+    font-weight: bolder;
+    opacity: 0.7;
+}
+
+span {
+    font-weight: bolder;
+    opacity: 0.8;
+    color: #271d24;
+    font-size: medium;
+}
+
+#pieDePagina {
+    background-color: #f1a76b;
+    font-size: small;
+    opacity: 0.8;
+    text-align: center;
+}
+
+.boton {
+    text-decoration: none;
+    color: #271d24;
+}
+
+button:hover {
+    background-color: #f8e5b9;
+}
+
+#visitanos {
+    border: 5px solid #f1a76b;
+    border-radius: 10px;
+    margin: 25px;
+    padding: 25px;
+    background-color: #271d24;
+}
+
+.divsHijos {
+    display: inline-flex;
+    align-items: center;
+    margin-inline: 2%;
+}
+
+.divsHijos > div{
+    padding-right: 50px;
+}
+
+#textoVisitanos {
+    margin: 25px;
+    padding: 25px;
+}
+
+#fotoInicio {
+    width: 95%;
+    height: 250px;
+}
+
+.centeredMltm {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+@media screen and (max-width:767px){
+    
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    
+}
+
+
+@media screen and (min-width: 1024px)  {
+    
+}
+
+
